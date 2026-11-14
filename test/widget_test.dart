@@ -151,11 +151,11 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('١. لا نجمع أي بيانات شخصية'), findsOneWidget);
       await tester.scrollUntilVisible(
-        find.text('٦. التحكم في البيانات والحذف'),
+        find.text('٥. التحكم في البيانات والحذف'),
         250,
       );
       await tester.pumpAndSettle();
-      expect(find.text('٦. التحكم في البيانات والحذف'), findsOneWidget);
+      expect(find.text('٥. التحكم في البيانات والحذف'), findsOneWidget);
 
       await tester.tap(find.byType(BackButton));
       await tester.pumpAndSettle();

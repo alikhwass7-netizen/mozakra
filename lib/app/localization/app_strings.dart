@@ -39,10 +39,10 @@ class AppStrings {
   String get nextExamTitle => isArabic ? 'الامتحان القادم' : 'Next exam';
   String get noUpcomingExams => isArabic ? 'لا توجد امتحانات مجدولة' : 'No upcoming exams';
   String get addExamAction => isArabic ? 'إضافة امتحان' : 'Add exam';
-  String get widgetPreviewTitle => isArabic ? 'معاينة ويدجت الشاشة الرئيسية' : 'Home widget snapshot';
+  String get widgetPreviewTitle => isArabic ? 'ملخص المذاكرة اليومي' : 'Daily study snapshot';
   String get widgetSyncedNote => isArabic
-      ? 'يتحدّث تلقائياً للعرض في ويدجت iOS'
-      : 'Synced locally for iOS Home Widget';
+      ? 'يتحدّث تلقائياً مع بطاقاتك وامتحاناتك'
+      : 'Updated automatically from your local cards & exams';
 
   // Decks & Flashcards
   String get subjectsAndDecks => isArabic ? 'المواد وحزم البطاقات' : 'Subjects & Decks';
@@ -178,12 +178,7 @@ class AppStrings {
                 'أصوات التركيز الهادئة (المطر والضوضاء البيضاء والدافئة) مدمجة محلياً داخل التطبيق ولا تتطلب اتصالاً بالشبكة. عند استيراد أو تصدير حزمة JSON أو CSV، يتم الوصول فقط للملف الذي تختاره بنفسك عبر منتقي ملفات النظام أو نافذة المشاركة.',
           ),
           (
-            title: '٥. ويدجت الشاشة الرئيسية على iOS',
-            body:
-                'تتم مشاركة ملخص البطاقة المستحقة والامتحان القادم محلياً بين التطبيق والويدجت عبر حاوية App Group المحلية (group.com.mozakraone) دون إرسال أي معلومات عبر الإنترنت.',
-          ),
-          (
-            title: '٦. التحكم في البيانات والحذف',
+            title: '٥. التحكم في البيانات والحذف',
             body:
                 'يمكنك في أي وقت حذف جميع البيانات الجاهزة الافتراضية أو مسح كل بيانات التطبيق نهائياً من شاشة الإعدادات، كما يؤدي حذف التطبيق من الجهاز إلى إزالة قاعدة البيانات المحلية بالكامل.',
           ),
@@ -210,12 +205,7 @@ class AppStrings {
                 'All ambient focus audio tracks are bundled locally inside the app. When importing or exporting JSON/CSV study decks, Mozakra only reads or shares the specific file you explicitly choose through the system picker or share sheet.',
           ),
           (
-            title: '5. iOS Home Screen Widget',
-            body:
-                'Due card counts and the next exam countdown are synced strictly on-device with the iOS WidgetKit extension via the local App Group container (group.com.mozakraone).',
-          ),
-          (
-            title: '6. Data Control & Deletion',
+            title: '5. Data Control & Deletion',
             body:
                 'You can delete all preloaded starter examples or clear your entire local database at any time from Settings. Uninstalling the app permanently removes all stored records.',
           ),
